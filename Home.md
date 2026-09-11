@@ -1,5 +1,8 @@
-Welcome to the matchup-sports-platform wiki!
+# 팀밋 운영 위키
 
-## 모바일 앱 출시
+## Android 앱 출시
 
-- [Android 앱 Google Play 출시 준비 현황](Android-App-Google-Play-출시-준비-현황)
+- [대표님용: Google Play 출시 준비 현황](Android-App-Google-Play-출시-준비-현황)
+- [개발팀용: Android 배포 기술 부록](Android-App-배포-기술-부록)
+
+대표님은 첫 번째 문서만 보셔도 현재 상황과 필요한 결정을 확인할 수 있습니다. 정확한 설정 이름과 기술 검증 항목은 두 번째 문서에 분리했습니다.
